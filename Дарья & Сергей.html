@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<!-- saved from url=(0114)file:///C:/Users/Azerty/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/index1.html -->
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Дарья &amp; Сергей</title>
+
+<link href="./Дарья &amp; Сергей_files/css2" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+  background: #000;
+  color: #fff;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  padding: 60px 20px;
+
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 1.5s ease;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* затемнение */
+section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 1;
+}
+
+/* контент */
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+/* HERO */
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 70px;
+  margin: 0;
+  letter-spacing: 2px;
+  animation: fadeUp 2s ease;
+}
+
+/* TIMER */
+.timer {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.timer div {
+  font-size: 24px;
+}
+
+/* TIMELINE */
+.timeline {
+  background: rgba(255,255,255,0.08);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+}
+
+/* COLORS */
+.colors {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.color {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.6);
+}
+
+.pink { background:#f6c1d1; }
+.blue { background:#c7e3f5; }
+.yellow { background:#f7f1b5; }
+.green { background:#cfe8d2; }
+.olive { background:#8a8f4a; }
+
+/* BACKGROUNDS (ТВОИ ФОТО) */
+.bg1 {
+  background: url('https://vk.com/away.php?to=https%3A%2F%2Fsun9-39.userapi.com%2Fs%2Fv1%2Fig2%2F7Z1uaBwNBCQ7WtjMt9vriTJbjQFEOIP-SDWu7s7qftnWk1NhlfTPS-FszPgoGgMYSIsvSKHeUbP2CEVkujuEtXB6.jpg%3Fquality%3D95%26as%3D32x48%2C48x72%2C72x108%2C108x162%2C160x240%2C240x360%2C360x540%2C480x720%2C540x810%2C640x960%2C720x1080%2C1080x1620%2C1280x1920%2C1440x2160%2C1600x2400%26from%3Dbu%26u%3Dh3LnsgLuCPFP2nIkT4zHF8EPsv19ikBM39-inDOoa4Y%26cs%3D640x0&utf=1') center/cover fixed;
+}
+
+.bg2 {
+  background: url('https://sun9-70.userapi.com/s/v1/ig2/scrxbajPvoexCaFWXSx0KHECQM8XEAwx_kiOXZ9cYKBhVZVJKNMH64mO566B5p7-T_zYOhuKgugOdaXt_zGxSblc.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1280x1920,1440x2160,1600x2400&from=bu&u=RVLVMs1F_qFgEE4R8OtfxN-QrhsGZAlULiR8qOGeBrQ&cs=1600x0') center/cover fixed;
+}
+
+.bg3 {
+  background: url('https://vk.com/away.php?to=https%3A%2F%2Fsun9-47.userapi.com%2Fs%2Fv1%2Fig2%2FixHlT32wVLzf44hNGj73LZILVO9lZv3jCMeJq3P7KOSBRnbTqHjBji5pQknTa0bGuKy0fxvb3_jArbzl4pCUXsIH.jpg%3Fquality%3D95%26as%3D32x48%2C48x72%2C72x108%2C108x162%2C160x240%2C240x360%2C360x540%2C480x720%2C540x810%2C640x960%2C720x1080%2C1080x1620%2C1280x1920%2C1440x2160%2C1600x2400%26from%3Dbu%26cs%3D1600x0&utf=1') center/cover fixed;
+}
+
+.bg4 {
+  background: url('https://sun9-61.userapi.com/s/v1/ig2/azdPZflEpbfYW10OxuwW6o15FpPhf5Z4fn_jJwlOi9VqUp-kKMh9lkw8i6pyiaw2zIfQMHDaRA5ky1T2OVQ86NWf.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1280x1920,1440x2160,1600x2400&from=bu&cs=1600x0') center/cover fixed;
+}
+
+.bg5 {
+  background: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc') center/cover fixed;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {opacity:0; transform:translateY(30px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 1 HERO -->
+<section class="hero bg1 show">
+  <div class="content">
+    <h1>Дарья &amp; Сергей</h1>
+    <p>Мы приглашаем вас разделить с нами самый важный день</p>
+  </div>
+</section>
+
+<!-- 2 DATE + TIMER -->
+<section class="bg2 show">
+  <div class="content">
+    <h2>20 августа 2026</h2>
+
+    <div class="timer">
+      <div><b id="days">123</b>
+дней</div>
+      <div><b id="hours">19</b>
+часов</div>
+      <div><b id="minutes">15</b>
+минут</div>
+      <div><b id="seconds">36</b>
+секунд</div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 TIMELINE -->
+<section class="bg3 show">
+  <div class="content">
+    <div class="timeline">
+      <h2>Тайминг дня</h2>
+      <p>💍 14:00 — Церемония</p>
+      <p>📸 15:30 — Фотосессия</p>
+      <p>🥂 17:00 — Банкет</p>
+      <p>💃 20:00 — Танцы</p>
+      <p>🎆 23:00 — Завершение вечера</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 MAP -->
+<section class="bg4 show">
+  <div class="content">
+    <h2>Место проведения</h2>
+    <iframe src="./Дарья &amp; Сергей_files/maps.html"></iframe>
+  </div>
+</section>
+
+<!-- 5 DRESS CODE -->
+<section class="bg5 show">
+  <div class="content">
+    <h2>Дресс-код</h2>
+
+    <div class="colors">
+      <div class="color pink"></div>
+      <div class="color blue"></div>
+      <div class="color yellow"></div>
+      <div class="color green"></div>
+      <div class="color olive"></div>
+</div>
+  </div>
+</section>
+
+<!-- RSVP -->
+<section class="show">
+  <div class="card">
+    <h2>С нетерпением ждём вас</h2>
+    <p>Пожалуйста, подтвердите участие</p>
+
+    <!-- Google Form -->
+    <iframe src="./Дарья &amp; Сергей_files/wBGfkj6pEau3Drqj9.html"></iframe>
+  </div>
+</section>
+
+<script>
+
+// scroll animation (плавное появление)
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+  const trigger = window.innerHeight * 0.85;
+
+  sections.forEach(sec => {
+    if (sec.getBoundingClientRect().top < trigger) {
+      sec.classList.add("show");
+    }
+  });
+});
+
+// TIMER
+const eventDate = new Date("August 20, 2026 14:00:00").getTime();
+
+setInterval(() => {
+  const now = new Date().getTime();
+  const diff = eventDate - now;
+
+  document.getElementById("days").innerText = Math.floor(diff / (1000*60*60*24));
+  document.getElementById("hours").innerText = Math.floor((diff / (1000*60*60)) % 24);
+  document.getElementById("minutes").innerText = Math.floor((diff / (1000*60)) % 60);
+  document.getElementById("seconds").innerText = Math.floor((diff / 1000) % 60);
+}, 1000);
+
+</script>
+
+
+</body></html>
